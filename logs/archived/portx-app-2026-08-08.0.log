@@ -1,0 +1,125 @@
+2026-08-08 05:57:06.901 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12h3m1s729ms523µs300ns).
+2026-08-08 05:57:14.294 [http-nio-9090-exec-9] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [81ms]
+2026-08-08 05:57:14.458 [http-nio-9090-exec-1] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [11ms]
+2026-08-08 05:57:17.992 [http-nio-9090-exec-3] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /dashboard -> Status 302 [13ms]
+2026-08-08 05:57:18.145 [http-nio-9090-exec-5] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /dispatcher/dashboard -> Status 200 [148ms]
+2026-08-08 05:57:30.531 [http-nio-9090-exec-7] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /admin/drivers/new -> Status 200 [40ms]
+2026-08-08 05:57:32.742 [http-nio-9090-exec-2] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /dashboard -> Status 302 [0ms]
+2026-08-08 05:57:32.812 [http-nio-9090-exec-3] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /dispatcher/dashboard -> Status 200 [65ms]
+2026-08-08 05:58:04.269 [http-nio-9090-exec-9] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET / -> Status 200 [84ms]
+2026-08-08 05:58:04.281 [http-nio-9090-exec-7] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET / -> Status 200 [15ms]
+2026-08-08 05:58:35.952 [http-nio-9090-exec-6] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [17ms]
+2026-08-08 05:58:46.077 [http-nio-9090-exec-7] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET / -> Status 200 [23ms]
+2026-08-08 05:59:20.124 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-08-08 05:59:20.132 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-08-08 05:59:20.140 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-08-08 05:59:25.772 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-08-08 05:59:25.826 [main] INFO  c.p.r.RouteSystemApplication - Starting RouteSystemApplication using Java 17.0.19 with PID 29284 (C:\Users\2507422\Desktop\PortX-main\target\classes started by 2507422 in C:\Users\2507422\Desktop\PortX-main)
+2026-08-08 05:59:25.828 [main] INFO  c.p.r.RouteSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-08-08 05:59:30.772 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-08 05:59:30.900 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 115 ms. Found 6 JPA repository interfaces.
+2026-08-08 05:59:32.162 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-08-08 05:59:32.195 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9090"]
+2026-08-08 05:59:32.210 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-08-08 05:59:32.210 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-08-08 05:59:32.299 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-08-08 05:59:32.299 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 6432 ms
+2026-08-08 05:59:32.522 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-08-08 05:59:32.718 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-08-08 05:59:32.784 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-08-08 05:59:33.210 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-08 05:59:33.257 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-08-08 05:59:33.522 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@642c72cf
+2026-08-08 05:59:33.538 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-08-08 05:59:33.642 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-08-08 05:59:35.682 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-08 05:59:35.835 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-08 05:59:37.281 [main] INFO  o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page template: index
+2026-08-08 05:59:37.529 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@7a285418, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@79e33802, org.springframework.security.web.context.SecurityContextHolderFilter@1b949de4, org.springframework.security.web.header.HeaderWriterFilter@98a0842, org.springframework.web.filter.CorsFilter@74471600, org.springframework.security.web.csrf.CsrfFilter@623be2a0, org.springframework.security.web.authentication.logout.LogoutFilter@3a1540be, com.portx.routesystem.security.JwtAuthFilter@229c4d34, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@4c682826, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@1dc9e4d2, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7ef8899d, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1cc878e6, org.springframework.security.web.session.SessionManagementFilter@525c0f74, org.springframework.security.web.access.ExceptionTranslationFilter@2c8f7d6a, org.springframework.security.web.access.intercept.AuthorizationFilter@1f138b74]
+2026-08-08 05:59:37.872 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9090"]
+2026-08-08 05:59:37.925 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path ''
+2026-08-08 05:59:37.948 [main] INFO  c.p.r.RouteSystemApplication - Started RouteSystemApplication in 12.844 seconds (process running for 13.846)
+2026-08-08 05:59:37.954 [main] INFO  c.p.r.config.DataInitializer - Truncating database tables and resetting Auto-Increment counters to 1...
+2026-08-08 05:59:38.794 [main] INFO  c.p.r.config.DataInitializer - Database tables truncated and Auto-Increment counters reset to 1 successfully.
+2026-08-08 05:59:39.159 [main] INFO  c.p.r.config.DataInitializer - Creating demo user [admin] with role [ADMIN]
+2026-08-08 05:59:39.330 [main] INFO  c.p.r.config.DataInitializer - Creating demo user [dispatcher] with role [DISPATCHER]
+2026-08-08 05:59:39.434 [main] INFO  c.p.r.config.DataInitializer - Creating demo user [driver1] with role [DRIVER]
+2026-08-08 05:59:39.584 [main] INFO  c.p.r.config.DataInitializer - 5 Sample Vehicles initialized (IDs 1-5)
+2026-08-08 05:59:39.618 [main] INFO  c.p.r.config.DataInitializer - 5 Sample Drivers initialized (IDs 1-5)
+2026-08-08 05:59:39.667 [main] INFO  c.p.r.config.DataInitializer - 5 Sample Routes initialized (IDs 1-5)
+2026-08-08 05:59:39.867 [main] INFO  c.p.r.config.DataInitializer - 5 Sample Deliveries initialized with synced Vehicle IN_TRANSIT and Driver ON_DUTY status
+2026-08-08 05:59:39.867 [main] INFO  c.p.r.config.DataInitializer - PortX Logistics ready - http://localhost:9090
+2026-08-08 05:59:44.751 [http-nio-9090-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-08 05:59:44.751 [http-nio-9090-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-08-08 05:59:44.751 [http-nio-9090-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2026-08-08 05:59:45.858 [http-nio-9090-exec-1] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET / -> Status 200 [937ms]
+2026-08-08 05:59:47.067 [http-nio-9090-exec-5] WARN  o.a.c.util.SessionIdGeneratorBase - Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [343] milliseconds.
+2026-08-08 05:59:47.091 [http-nio-9090-exec-5] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [746ms]
+2026-08-08 06:00:11.466 [http-nio-9090-exec-8] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET / -> Status 200 [122ms]
+2026-08-08 06:00:12.460 [http-nio-9090-exec-1] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [35ms]
+2026-08-08 06:00:40.936 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-08-08 06:00:40.936 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-08-08 06:00:40.950 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-08-08 06:00:45.154 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-08-08 06:00:45.213 [main] INFO  c.p.r.RouteSystemApplication - Starting RouteSystemApplication using Java 17.0.19 with PID 28940 (C:\Users\2507422\Desktop\PortX-main\target\classes started by 2507422 in C:\Users\2507422\Desktop\PortX-main)
+2026-08-08 06:00:45.215 [main] INFO  c.p.r.RouteSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-08-08 06:00:46.288 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-08-08 06:00:46.383 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 79 ms. Found 6 JPA repository interfaces.
+2026-08-08 06:00:47.009 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-08-08 06:00:47.030 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9090"]
+2026-08-08 06:00:47.030 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-08-08 06:00:47.030 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-08-08 06:00:47.174 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-08-08 06:00:47.176 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1907 ms
+2026-08-08 06:00:47.349 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-08-08 06:00:47.397 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-08-08 06:00:47.429 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-08-08 06:00:47.704 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-08-08 06:00:47.730 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-08-08 06:00:47.893 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1a0d313
+2026-08-08 06:00:47.893 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-08-08 06:00:47.958 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-08-08 06:00:49.527 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-08-08 06:00:49.702 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-08-08 06:00:51.283 [main] INFO  o.s.b.a.w.s.WelcomePageHandlerMapping - Adding welcome page template: index
+2026-08-08 06:00:51.663 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6980fa39, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1a000fff, org.springframework.security.web.context.SecurityContextHolderFilter@156d7556, org.springframework.security.web.header.HeaderWriterFilter@3894d1b1, org.springframework.web.filter.CorsFilter@7c855ef0, org.springframework.security.web.csrf.CsrfFilter@15096b0e, org.springframework.security.web.authentication.logout.LogoutFilter@62d5617, com.portx.routesystem.security.JwtAuthFilter@d7c00de, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@6cd1ee, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@2c8f7d6a, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@77331437, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@3dedc8b8, org.springframework.security.web.session.SessionManagementFilter@253c7189, org.springframework.security.web.access.ExceptionTranslationFilter@1d2ce035, org.springframework.security.web.access.intercept.AuthorizationFilter@106c73ed]
+2026-08-08 06:00:52.221 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9090"]
+2026-08-08 06:00:52.254 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path ''
+2026-08-08 06:00:52.272 [main] INFO  c.p.r.RouteSystemApplication - Started RouteSystemApplication in 7.686 seconds (process running for 8.233)
+2026-08-08 06:00:52.280 [main] INFO  c.p.r.config.DataInitializer - Truncating database tables and resetting Auto-Increment counters to 1...
+2026-08-08 06:00:52.857 [main] INFO  c.p.r.config.DataInitializer - Database tables truncated and Auto-Increment counters reset to 1 successfully.
+2026-08-08 06:00:53.146 [main] INFO  c.p.r.config.DataInitializer - Creating demo user [admin] with role [ADMIN]
+2026-08-08 06:00:53.395 [main] INFO  c.p.r.config.DataInitializer - Creating demo user [dispatcher] with role [DISPATCHER]
+2026-08-08 06:00:53.538 [main] INFO  c.p.r.config.DataInitializer - Creating demo user [driver1] with role [DRIVER]
+2026-08-08 06:00:53.707 [main] INFO  c.p.r.config.DataInitializer - 5 Sample Vehicles initialized (IDs 1-5)
+2026-08-08 06:00:53.750 [main] INFO  c.p.r.config.DataInitializer - 5 Sample Drivers initialized (IDs 1-5)
+2026-08-08 06:00:53.797 [main] INFO  c.p.r.config.DataInitializer - 5 Sample Routes initialized (IDs 1-5)
+2026-08-08 06:00:53.985 [main] INFO  c.p.r.config.DataInitializer - 5 Sample Deliveries initialized with synced Vehicle IN_TRANSIT and Driver ON_DUTY status
+2026-08-08 06:00:53.985 [main] INFO  c.p.r.config.DataInitializer - PortX Logistics ready - http://localhost:9090
+2026-08-08 06:01:01.565 [http-nio-9090-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-08 06:01:01.565 [http-nio-9090-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-08-08 06:01:01.573 [http-nio-9090-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 8 ms
+2026-08-08 06:01:03.103 [http-nio-9090-exec-1] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET / -> Status 200 [1338ms]
+2026-08-08 06:01:04.434 [http-nio-9090-exec-10] WARN  o.a.c.util.SessionIdGeneratorBase - Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [370] milliseconds.
+2026-08-08 06:01:04.470 [http-nio-9090-exec-10] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [858ms]
+2026-08-08 06:01:15.871 [http-nio-9090-exec-6] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [36ms]
+2026-08-08 06:01:16.125 [http-nio-9090-exec-8] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [29ms]
+2026-08-08 06:01:49.611 [http-nio-9090-exec-5] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /dashboard -> Status 302 [26ms]
+2026-08-08 06:01:51.302 [http-nio-9090-exec-1] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /admin/dashboard -> Status 200 [1674ms]
+2026-08-08 06:02:25.060 [http-nio-9090-exec-7] WARN  c.p.r.config.RequestLoggingFilter - HTTP GET /actuator/health -> Status 500 [12ms]
+2026-08-08 06:02:40.262 [http-nio-9090-exec-9] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET / -> Status 200 [22ms]
+2026-08-08 06:02:51.073 [http-nio-9090-exec-1] WARN  c.p.r.config.RequestLoggingFilter - HTTP GET /home -> Status 500 [16ms]
+2026-08-08 06:02:56.549 [http-nio-9090-exec-10] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [16ms]
+2026-08-08 06:02:59.711 [http-nio-9090-exec-8] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [17ms]
+2026-08-08 06:03:09.891 [http-nio-9090-exec-5] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /admin/dashboard -> Status 200 [197ms]
+2026-08-08 07:05:32.723 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=57m43s406ms774µs300ns).
+2026-08-08 07:13:14.411 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m11s595ms434µs).
+2026-08-08 07:32:51.539 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=17m7s92ms994µs400ns).
+2026-08-08 07:40:52.797 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5m1s212ms990µs100ns).
+2026-08-08 07:58:46.363 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=14m23s504ms18µs600ns).
+2026-08-08 13:41:03.390 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5h39m16s975ms956µs800ns).
+2026-08-08 13:41:50.274 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=46s885ms308µs100ns).
+2026-08-08 13:44:25.598 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m11s426ms708µs100ns).
+2026-08-08 13:45:13.432 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=47s831ms475µs999ns).
+2026-08-08 13:49:41.222 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m57s735ms504µs400ns).
+2026-08-08 14:37:00.753 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=44m19s472ms838µs999ns).

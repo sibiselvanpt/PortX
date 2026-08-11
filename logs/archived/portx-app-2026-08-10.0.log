@@ -1,0 +1,45 @@
+2026-08-10 08:48:30.429 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=21h29m1s730ms464µs100ns).
+2026-08-10 09:18:20.901 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m20s21ms846µs500ns).
+2026-08-10 09:20:22.001 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m1s3ms168µs300ns).
+2026-08-10 09:43:02.280 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=22m40s269ms399µs200ns).
+2026-08-10 09:52:50.275 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m17s906ms668µs600ns).
+2026-08-10 09:56:41.636 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=51s308ms280µs100ns).
+2026-08-10 10:01:45.968 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m4s278ms116µs400ns).
+2026-08-10 17:45:56.212 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7h40m10s161ms505µs).
+2026-08-10 18:11:49.342 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=25m59s861ms62µs300ns).
+2026-08-10 18:11:56.968 [http-nio-9090-exec-4] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET / -> Status 200 [454ms]
+2026-08-10 18:11:57.005 [http-nio-9090-exec-10] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET / -> Status 200 [60ms]
+2026-08-10 18:11:57.052 [http-nio-9090-exec-7] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET / -> Status 200 [76ms]
+2026-08-10 18:11:57.160 [http-nio-9090-exec-5] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET / -> Status 200 [112ms]
+2026-08-10 18:11:57.228 [http-nio-9090-exec-2] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET / -> Status 200 [52ms]
+2026-08-10 18:11:57.312 [http-nio-9090-exec-9] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET / -> Status 200 [96ms]
+2026-08-10 18:11:58.231 [http-nio-9090-exec-6] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [472ms]
+2026-08-10 18:11:58.532 [http-nio-9090-exec-4] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [28ms]
+2026-08-10 18:12:00.684 [http-nio-9090-exec-10] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [26ms]
+2026-08-10 18:12:00.826 [http-nio-9090-exec-2] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [17ms]
+2026-08-10 18:12:01.698 [http-nio-9090-exec-1] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [17ms]
+2026-08-10 18:12:01.738 [http-nio-9090-exec-3] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [10ms]
+2026-08-10 18:12:01.755 [http-nio-9090-exec-4] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [11ms]
+2026-08-10 18:12:01.769 [http-nio-9090-exec-10] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [14ms]
+2026-08-10 18:12:03.698 [http-nio-9090-exec-2] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /dashboard -> Status 302 [2ms]
+2026-08-10 18:12:04.177 [http-nio-9090-exec-5] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /dispatcher/dashboard -> Status 200 [471ms]
+2026-08-10 18:12:07.082 [http-nio-9090-exec-4] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /admin/drivers/new -> Status 200 [68ms]
+2026-08-10 18:12:09.769 [http-nio-9090-exec-5] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /dispatcher/dashboard -> Status 200 [261ms]
+2026-08-10 18:12:11.761 [http-nio-9090-exec-4] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /admin/vehicles/new -> Status 200 [8ms]
+2026-08-10 18:12:14.277 [http-nio-9090-exec-7] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /dispatcher/dashboard -> Status 200 [119ms]
+2026-08-10 18:12:15.922 [http-nio-9090-exec-8] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /admin/routes/new -> Status 200 [141ms]
+2026-08-10 18:12:51.341 [http-nio-9090-exec-9] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /admin/drivers -> Status 200 [89ms]
+2026-08-10 18:13:34.583 [http-nio-9090-exec-4] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /admin/vehicles -> Status 200 [167ms]
+2026-08-10 18:13:55.789 [http-nio-9090-exec-5] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /admin/routes -> Status 200 [110ms]
+2026-08-10 18:14:04.215 [http-nio-9090-exec-4] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /admin/deliveries -> Status 200 [275ms]
+2026-08-10 18:14:27.600 [http-nio-9090-exec-5] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /invoices -> Status 200 [210ms]
+2026-08-10 18:14:30.790 [http-nio-9090-exec-4] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /dashboard -> Status 302 [6ms]
+2026-08-10 18:14:31.010 [http-nio-9090-exec-7] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /dispatcher/dashboard -> Status 200 [206ms]
+2026-08-10 18:14:36.113 [http-nio-9090-exec-8] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /dispatcher/deliveries/new -> Status 200 [199ms]
+2026-08-10 18:14:38.396 [http-nio-9090-exec-10] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /dispatcher/dashboard -> Status 200 [197ms]
+2026-08-10 18:20:37.373 [http-nio-9090-exec-7] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [15ms]
+2026-08-10 18:20:37.644 [http-nio-9090-exec-2] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [65ms]
+2026-08-10 18:20:40.809 [http-nio-9090-exec-9] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET / -> Status 200 [25ms]
+2026-08-10 18:20:41.069 [http-nio-9090-exec-6] INFO  c.p.r.config.RequestLoggingFilter - HTTP GET /login -> Status 200 [16ms]
+2026-08-10 18:20:46.303 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m53s774ms344µs300ns).
+2026-08-10 18:37:40.823 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10m24s419ms295µs500ns).
